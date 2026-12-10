@@ -1,5 +1,9 @@
 # Project 3 — Indian Mutual Fund Performance, Risk & Portfolio Overlap Analytics
 
+[![pytest](https://img.shields.io/badge/pytest-6_passed-success.svg)](./tests/) ![Python 3.14](https://img.shields.io/badge/Python-3.14-blue.svg) ![Streamlit App](https://img.shields.io/badge/Streamlit-Interactive_App-FF4B4B.svg) ![Excel COM Verified](https://img.shields.io/badge/Excel_COM-1848_Formulas_PASS-success.svg)
+
+**Quick Links:** [PDF Case Study](./outputs/Project-3_Mutual_Fund_Case_Study.pdf) · [Excel Overlap Model](./outputs/Mutual_Fund_Risk_Overlap_Model.xlsx) · [Streamlit App (`app.py`)](./app.py) · [Methodology](./docs/methodology.md) · [Interview Prep](./docs/interview_prep.md)
+
 > **Non-Advisory Disclosure:** Educational portfolio analytics project using official SEBI/AMC monthly disclosures and AMFI NAV records. Provides **zero** buy, sell, switch, or retain recommendations.
 
 ## Key Analytical Results (`2026-10-31` Disclosures | `1,230` Aligned Days `2021-12-01` to `2026-12-09`)
@@ -33,3 +37,19 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pytest -v tests/
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
+
+
+## Key Visualizations
+| 5x5 ISIN Holdings Overlap Heatmap | Overlap Network (>=20% Edges) |
+|---|---|
+| ![Overlap Heatmap](outputs/charts/overlap_heatmap_5x5.png) | ![Overlap Network](outputs/charts/overlap_network_graph.png) |
+
+## Deploy on Streamlit Community Cloud
+Configured with `.streamlit/config.toml` and cross-platform `requirements.txt` (`pywin32` isolated to `win32`). When connecting on [share.streamlit.io](https://share.streamlit.io), choose **Main file path:** `app.py` and **Python 3.14** under Advanced Settings.
+
+## Complete 5-Project Finance Portfolio
+- [1. TCS Equity Research & DCF Valuation](https://github.com/ankit-design12/equity-research-tcs-dcf)
+- [2. Indian Mainboard IPO Listing Reality Checker](https://github.com/ankit-design12/ipo-listing-reality-checker)
+- [3. Mutual Fund Risk, Return & Overlap Analytics](https://github.com/ankit-design12/mutual-fund-risk-overlap-analytics) *(Current Repo)*
+- [4. Forensic Accounting Red-Flag Screener](https://github.com/ankit-design12/forensic-accounting-red-flag-screener)
+- [5. Apparel E-Commerce FP&A Model](https://github.com/ankit-design12/ecommerce-fpa-profitability-model)

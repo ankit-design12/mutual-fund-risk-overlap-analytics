@@ -215,14 +215,14 @@
     "notes": "Recalculated via Microsoft Excel COM and saved cached values."
   },
   "charts": {
-    "returns_3y_5y_comparison": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\returns_3y_5y_comparison.png",
-    "risk_return_scatter": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\risk_return_scatter.png",
-    "expense_ratio_comparison": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\expense_ratio_comparison.png",
-    "max_drawdown_comparison": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\max_drawdown_comparison.png",
-    "overlap_heatmap_5x5": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\overlap_heatmap_5x5.png",
-    "overlap_network_graph": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\overlap_network_graph.png",
-    "look_through_top_stocks_sectors": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\look_through_top_stocks_sectors.png"
+    "returns_3y_5y_comparison": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\returns_3y_5y_comparison.png",
+    "risk_return_scatter": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\risk_return_scatter.png",
+    "expense_ratio_comparison": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\expense_ratio_comparison.png",
+    "max_drawdown_comparison": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\max_drawdown_comparison.png",
+    "overlap_heatmap_5x5": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\overlap_heatmap_5x5.png",
+    "overlap_network_graph": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\overlap_network_graph.png",
+    "look_through_top_stocks_sectors": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\charts\\look_through_top_stocks_sectors.png"
   },
-  "excel_path": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\Mutual_Fund_Risk_Overlap_Model.xlsx",
-  "pdf_path": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\Project-3_Mutual_Fund_Case_Study.pdf"
+  "excel_path": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\Mutual_Fund_Risk_Overlap_Model.xlsx",
+  "pdf_path": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-3-Mutual-Fund-Analytics\\outputs\\Project-3_Mutual_Fund_Case_Study.pdf"
 }
